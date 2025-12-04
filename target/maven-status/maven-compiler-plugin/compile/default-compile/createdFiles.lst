@@ -1,0 +1,5 @@
+pages\LeverApplicationPage.class
+pages\BasePage.class
+pages\QAPage.class
+pages\CareersPage.class
+pages\HomePage.class
